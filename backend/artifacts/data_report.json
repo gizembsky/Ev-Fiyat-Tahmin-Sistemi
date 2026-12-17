@@ -1,0 +1,120 @@
+{
+ "raw_rows": 20326,
+ "steps": [
+  {
+   "step": "Tekrarlayan ilanlar (tüm sütunlar aynı)",
+   "removed": 195,
+   "remaining": 20131
+  },
+  {
+   "step": "Eksik değer içeren kayıtlar",
+   "removed": 255,
+   "remaining": 19876
+  },
+  {
+   "step": "Net alan 20–500 m² dışı",
+   "removed": 166,
+   "remaining": 19710
+  },
+  {
+   "step": "Oda sayısı 1–8 dışı",
+   "removed": 67,
+   "remaining": 19643
+  },
+  {
+   "step": "Fiyat %1–%99 dışı (643,780–17,679,000 TL)",
+   "removed": 394,
+   "remaining": 19249
+  },
+  {
+   "step": "Kaydı 30'dan az olan iller",
+   "removed": 112,
+   "remaining": 19137
+  }
+ ],
+ "missing_before": {
+  "net_m2": 0,
+  "rooms": 255,
+  "city": 0,
+  "price": 0
+ },
+ "unsupported_cities": {
+  "Erzincan": 27,
+  "Kırşehir": 24,
+  "Çankırı": 15,
+  "Iğdır": 11,
+  "Bitlis": 9,
+  "Ardahan": 8,
+  "Artvin": 5,
+  "Ağrı": 4,
+  "İstanbul": 4,
+  "Bingöl": 3,
+  "Ankara": 1,
+  "Hakkâri": 1
+ },
+ "clean_rows": 19137,
+ "supported_cities": {
+  "Diyarbakır": 1407,
+  "Adana": 1387,
+  "Antalya": 1376,
+  "Denizli": 1376,
+  "Gaziantep": 1373,
+  "Kocaeli": 1254,
+  "Eskişehir": 925,
+  "Çanakkale": 899,
+  "Bursa": 787,
+  "Kırklareli": 624,
+  "Çorum": 617,
+  "Balıkesir": 520,
+  "Afyonkarahisar": 467,
+  "Giresun": 459,
+  "Edirne": 452,
+  "Kayseri": 444,
+  "Hatay": 405,
+  "İzmir": 359,
+  "Düzce": 353,
+  "Elazığ": 348,
+  "Batman": 318,
+  "Kilis": 306,
+  "Bolu": 296,
+  "Kahramanmaraş": 284,
+  "Isparta": 225,
+  "Kars": 207,
+  "Burdur": 197,
+  "Amasya": 192,
+  "Kırıkkale": 153,
+  "Bartın": 137,
+  "Kastamonu": 135,
+  "Karabük": 113,
+  "Adıyaman": 112,
+  "Erzurum": 110,
+  "Konya": 104,
+  "Aksaray": 100,
+  "Karaman": 96,
+  "Bilecik": 88,
+  "Aydın": 56,
+  "Bayburt": 45,
+  "Gümüşhane": 31
+ },
+ "ranges": {
+  "net_m2": [
+   22.0,
+   500.0
+  ],
+  "rooms": [
+   1.0,
+   8.0
+  ],
+  "price": [
+   649000.0,
+   17650000.0
+  ]
+ },
+ "median_price": 2280000.0,
+ "mean_price": 2876367.112609082,
+ "currency": "TL",
+ "notes": [
+  "Veri setinde ilçe sütunu yok; ilçe bazlı tahmin desteklenmez.",
+  "Model yalnızca il, net m² ve oda sayısını kullanır (banyo, bina yaşı ve kat sayısı kullanılmaz)."
+ ]
+}
